@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7 Sage Al-Hikma | Digital Business Card</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap');
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: #0f172a; /* Slate 900 */
+            background-image: url('https://lh3.googleusercontent.com/u/0/d/1rRkYCyCWyCNbiJ3ZFtPQk7Pu1iaUO63y');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .font-serif-display {
+            font-family: 'Cinzel', serif;
+        }
+
+        /* Glassmorphism Card */
+        .glass-card {
+            background: transparent(1px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+           
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* Gold Gradient Text */
+        .text-gold-gradient {
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        /* Button Hover Glow */
+        .btn-glow:hover {
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+        }
+
+        /* Animation */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 text-white">
+
+    <!-- Main Card Container -->
+    <main class="w-full max-w-md glass-card rounded-3xl overflow-hidden relative">
+        
+        <!-- Decorative Top Light -->
+        <div class="absolute top-0 left-1/2 transform -translate-x-1/2 w-full h-1 bg-gradient-to-r from-transparent via-yellow-600 to-transparent opacity-50"></div>
+
+        <!-- Content Wrapper -->
+        <div class="p-8 flex flex-col items-center text-center relative z-10">
+
+            <!-- Company Name -->
+            <h1 class="font-serif-display text-2xl font-bold tracking-wider text-blue-gradient mb-0">7 SAGE AL-HIKMA</h1>
+            <p class="text-blue-200 text-sm tracking-[0.2em] uppercase mb-6">Premium Carpentry & Shopfitting</p>
+
+            <!-- Contact Details Grid -->
+            <div class="w-full space-y-4 mb-8">
+                
+                <!-- Phone -->
+                <a href="tel:0628270432" class="flex items-center p-3 rounded-xl bg-slate-800/50 hover:bg-slate-700/50 transition border border-slate-700 group">
+                    <div class="w-10 h-10 rounded-full bg-blue-900/50 flex items-center justify-center text-blue-300 group-hover:text-white group-hover:bg-blue-600 transition">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="ml-4 text-left">
+                        <p class="text-xs text-slate-400 uppercase">Call or WhatsApp</p>
+                        <p class="font-semibold text-lg">062 827 0432</p>
+                    </div>
+                    <div class="ml-auto text-slate-500 group-hover:text-white transition">
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </a>
+
+                <!-- Email -->
+                <a href="mailto:7sagealhikma@gmail.com" class="flex items-center p-3 rounded-xl bg-slate-800/50 hover:bg-slate-700/50 transition border border-slate-700 group">
+                    <div class="w-10 h-10 rounded-full bg-blue-900/50 flex items-center justify-center text-blue-300 group-hover:text-white group-hover:bg-blue-600 transition">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="ml-4 text-left overflow-hidden">
+                        <p class="text-xs text-slate-400 uppercase">Email</p>
+                        <p class="font-semibold truncate">7sagealhikma@gmail.com</p>
+                    </div>
+                    <div class="ml-auto text-slate-500 group-hover:text-white transition">
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </a>
+
+                <!-- Location -->
+                <div class="flex items-center p-3 rounded-xl bg-slate-800/50 border border-slate-700">
+                    <div class="w-10 h-10 rounded-full bg-blue-900/50 flex items-center justify-center text-blue-300">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="ml-4 text-left">
+                        <p class="text-xs text-slate-400 uppercase">Website</p>
+                        <p class="font-semibold text-sm leading-tight">https://7sagealhikma-lang.github.io/Carpentry7sage/</p>
+                    </div>
+                    <div class="ml-auto text-slate-500 group-hover:text-white transition">
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="grid grid-cols-2 gap-4 w-full mb-8">
+                <a href="https://wa.me/27628270432?text=Hello%20Yusuf,%20I%20got%20your%20contact%20from%20your%20digital%20card." target="_blank" class="btn-glow flex items-center justify-center gap-2 bg-green-600 hover:bg-green-500 text-white py-3 rounded-xl font-bold transition transform hover:-translate-y-1">
+                    <i class="fab fa-whatsapp text-xl"></i> WhatsApp
+                </a>
+                <button onclick="downloadVCard()" class="btn-glow flex items-center justify-center gap-2 bg-gradient-to-r from-yellow-600 to-yellow-500 hover:from-yellow-500 hover:to-yellow-400 text-slate-900 py-3 rounded-xl font-bold transition transform hover:-translate-y-1">
+                    <i class="fas fa-download"></i> Save Contact
+                </button>
+            </div>
+
+        
+            <!-- Footer -->
+            <div class="mt-1 text-slate-100 text-xs mb-1">
+                <p>&copy; 2024 7 Sage Al-Hikma. All rights reserved.</p>
+                <p class="mt-0">Owner: Yusuf Ibrahim</p>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        // Function to generate and download vCard
+        function downloadVCard() {
+            const vCardData = `BEGIN:VCARD
+VERSION:3.0
+FN:Yusuf Ibrahim (7 Sage Al-Hikma)
+N:Ibrahim;Yusuf;;;
+ORG:7 Sage Al-Hikma
+TITLE:Owner
+TEL;TYPE=CELL:+27628270432
+EMAIL;TYPE=WORK:7sagealhikma@gmail.com
+ADR;TYPE=WORK:;;Erinhof, De Lange St, Durban Rd;Bellville Central;Cape Town;7530;South Africa
+URL:https://7sagealhikma.co.za
+NOTE:Premium Carpentry & Shopfitting Services in Bellville, Cape Town.
+END:VCARD`;
+
+            const blob = new Blob([vCardData], { type: 'text/vcard' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.style.display = 'none';
+            a.href = url;
+            a.download = '7_Sage_Al_Hikma_Contact.vcf';
+            document.body.appendChild(a);
+            a.click();
+            window.URL.revokeObjectURL(url);
+            document.body.removeChild(a);
+        }
+    </script>
+</body>
+</html>
